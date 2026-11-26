@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanjida Akter Mithila | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <a href="#home" class="logo">Mithila</a>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#research">Research</a>
+        <a href="#certificates">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <button id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="panel hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Sanjida Akter Mithila</h1>
+        <p class="typing"><span id="typed"></span><span class="cursor">|</span></p>
+        <p class="tagline">Always eager to explore emerging technologies, adapt to new challenges, and transform innovative ideas into meaningful digital experiences.</p>
+        <div class="row">
+          <a href="#projects" class="btn primary">View My Projects</a>
+          <a href="cv.pdf" download class="btn">Resume</a>
+        </div>
+        <div class="row links">
+          <a href="https://github.com/Mithila59" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/sanjida-akter-mithila-2144a3222/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <img src="graduation.svg" alt="Graduation caps thrown in the air" class="hero-img">
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel section">
+      <h2>About Me</h2>
+      <p>A student of Computer Science and Engineering at Daffodil International University with interests in UI/UX Design, Web Development and Software Quality Assurance & Testing.</p>
+      <p>I have also gained academic research experience in Deep Learning and Computer Vision through a project. This experience has helped me develop my analytical thinking, problem-solving, and research skills. </p>
+      <p>Alongside my technical interests, I value effective communication, teamwork, adaptability, and time management. I am always motivated to learn new technologies, take on challenges, and grow as a professional.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="panel section">
+      <h2>Technical Skills</h2>
+      <div id="skills-list" class="grid"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel section">
+      <h2>Projects</h2>
+      <div id="projects-list" class="grid"></div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="panel section">
+      <h2>Education</h2>
+      <div id="education-list" class="grid"></div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="panel section">
+      <h2>Research &amp; Publications</h2>
+      <div id="research-box"></div>
+    </section>
+
+    <!-- CERTIFICATES & ACHIEVEMENTS -->
+    <section id="certificates" class="panel section">
+      <h2>Certificates &amp; Achievements</h2>
+      <div id="cert-box" class="grid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel section">
+      <h2>Let's Connect</h2>
+      <p>I am always interested in learning, collaborating and exploring new opportunities in technology and software development. If you have a project or an inquiry, feel free to reach out.</p>
+      <ul class="facts">
+        <li><strong>Email:</strong> <a href="mailto:rezamithila67@gmail.com">rezamithila67@gmail.com</a></li>
+        <li><strong>Location:</strong> Dhaka, Bangladesh</li>
+      </ul>
+      <div class="row">
+        <a class="btn primary" href="mailto:rezamithila67@gmail.com">Email Me</a>
+        <a class="btn" href="https://github.com/Mithila59" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/sanjida-akter-mithila-2144a3222/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Sanjida Akter Mithila</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
